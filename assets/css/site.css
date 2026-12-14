@@ -511,8 +511,7 @@ a:hover {
 
 .effective {
   display: flex;
-  flex-wrap: wrap;
-  column-gap: 1.5rem;
+  flex-direction: column;
   margin: 0 0 1.5rem;
   color: var(--ink-muted);
 }
@@ -627,6 +626,15 @@ a:hover {
 
   .policy h1 {
     font-size: 3rem;
+  }
+}
+
+/* The policy's dates and version: one row once all three fit (about 40rem). */
+@media (min-width: 48em) {
+  .effective {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 1.5rem;
   }
 }
 

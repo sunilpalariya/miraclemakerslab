@@ -129,9 +129,10 @@ If you add ad networks through AdMob mediation, add their lines to `app-ads.txt`
 
 - **Update it whenever the game's data practices change**, before the change ships: a new SDK, ad network or Google service, new data collected, a new purpose, a different retention period, an account system, a server of our own.
 - **The game relies on Android Auto Backup being on.** If Sort Rogue ever turns backup off, adds cloud saves or adds sign-in, update this policy.
+- **RevenueCat:** if the game ever sets its own RevenueCat user ID, sends customer attributes (such as an email), collects device identifiers for RevenueCat, or uses RevenueCat Paywalls or Customer Center, update this policy.
 - **Keep it in line with the Play Console's Data safety form.** When you change one, check the other, and check them against what AdMob and Firebase are set up to do.
 - **List every ad network** added through AdMob mediation before it goes live; the policy says so.
-- **Update the dates at the top** every time you change the policy: "Last updated" to the day you change it, and the effective date to the day the new version takes effect (usually the same day). Tell players about material changes in the game; the policy promises that too.
+- **Update the version and the dates at the top** every time you change the policy: bump the version (1.3 → 1.4 …), set "Last updated" to the day you change it, and the effective date to the day the new version takes effect (usually the same day). Tell players about material changes in the game; the policy promises that too.
 - **Before launching another game**, update the policy to say whether it covers that game.
 
 ## Licence
