@@ -46,13 +46,16 @@
   <main id="main">
     <article class="wrap policy">
       <h1>Privacy policy</h1>
-      <p class="effective">Effective date: <time datetime="2026-12-14">14 December 2026</time></p>
+      <p class="effective">
+        <span>Effective date: <time datetime="2026-12-14">14 December 2026</time></span>
+        <span>Last updated: <time datetime="2026-12-14">14 December 2026</time></span>
+      </p>
       <p>This policy explains what information Miracle Makers Lab collects through its games and this website, why, and the choices you have. It covers Sort Rogue, our first game, and this website. If we publish more games, this page will say which ones it covers.</p>
 
       <section class="card summary" id="in-short">
         <h2>In short</h2>
         <ul>
-          <li><strong>Your game is saved on your phone, not with us.</strong> Your progress, coins, items, settings and saves are stored on your device. There's no account, and they're never sent to us. If your phone backs up to your Google account, Android may include them in that backup.</li>
+          <li><strong>Your game is saved on your phone, not with us.</strong> Your progress, coins, items, settings and saves are stored on your device. There's no account, and your saved game is never sent to us. If your phone backs up to your Google account, Android may include it in that backup.</li>
           <li><strong>Google services run the ads, analytics, crash reports and purchases.</strong> They collect some information about your device and how you use the game, as explained below.</li>
           <li><strong>Personalised ads need your consent where the law requires it.</strong> In those places, the game shows personalised ads, and runs analytics, only if you agree. You can change your choice at any time in the game under Settings → Privacy options.</li>
           <li><strong>We never see your card, UPI or bank details.</strong> Google Play handles payments.</li>
@@ -100,13 +103,13 @@
         <h2>Sort Rogue: your game data</h2>
         <ul>
           <li><strong>Stored on your device:</strong> your progress and stars, coins and items, settings, saved runs, Daily Run streak, achievements and collection.</li>
-          <li><strong>Never sent to us:</strong> we don't receive or store any of this game data.</li>
+          <li><strong>Never sent to us:</strong> we don't receive or store your saved game.</li>
           <li><strong>Your phone's backup:</strong> if backup is on in your phone's settings, Android may include this game data in your phone's backup to your Google account, and copy it to a new phone when you transfer your data. Google stores these backups under its own <a href="https://policies.google.com/privacy">privacy policy</a>, and we can't access them.</li>
           <li><strong>Deleting it:</strong> uninstalling the game or clearing its data deletes it from your phone. If your phone has backed it up, the backup can restore it when you reinstall the game. You can delete your backups in your Google account; see Google's help on how to <a href="https://support.google.com/android/answer/2819582">back up or restore data on your Android device</a>.</li>
           <li><strong>No account:</strong> there's no account and no sign-in.</li>
           <li><strong>Not collected:</strong> Sort Rogue doesn't collect your name, email address, contacts, precise location, photos or anything from your microphone.</li>
         </ul>
-        <p>Separately, the <a href="#google-services">Google services</a> described below collect some information about your device and how you play, but not your saved game.</p>
+        <p>Separately, the <a href="#google-services">Google services</a> described below collect some information about your device and how you play, such as gameplay and purchase events, but not your saved game.</p>
       </section>
 
       <section id="notifications">
@@ -146,12 +149,24 @@
         <p>Learn more in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 
         <h3 id="firebase">Analytics, crash reports and settings: Google Firebase</h3>
+        <p><strong>Firebase Analytics</strong> records:</p>
         <ul>
-          <li><strong>Firebase Analytics</strong> records gameplay and usage events, with an app instance ID, your device model, your Android version, and your country or region (worked out from your IP address). We use it to understand how the game is played and to improve it.</li>
-          <li><strong>Firebase Crashlytics</strong> sends a crash report when the game crashes: a stack trace, the state of your device at the time, and an installation ID. We use these reports to find and fix bugs.</li>
-          <li><strong>Firebase Remote Config</strong> uses an installation ID to fetch game settings, so that we can tune the game without an update.</li>
+          <li>gameplay and usage events, including purchase events (which item was bought and its price);</li>
+          <li>an app instance ID;</li>
+          <li>your device model and Android version;</li>
+          <li>your approximate location, such as your country or city, worked out from your IP address. We never receive your precise location.</li>
         </ul>
-        <p>Where the law requires consent, analytics run only with yours. Analytics event data is kept for up to 14 months, and crash reports for 90 days.</p>
+        <p>Analytics doesn't collect your Advertising ID. We use Analytics to understand how the game is played and to improve it.</p>
+        <p><strong>Firebase Crashlytics</strong> sends a report when the game crashes or runs into an error it recovers from (for example, a save it couldn't read). A report includes:</p>
+        <ul>
+          <li>a stack trace;</li>
+          <li>the state of your device at the time, such as its model, Android version and free memory;</li>
+          <li>the last few game events before the problem (only with your analytics consent, where consent is required);</li>
+          <li>an installation ID.</li>
+        </ul>
+        <p>We use these reports to find and fix bugs.</p>
+        <p><strong>Firebase Remote Config</strong> uses an installation ID and your device's country, language, time zone, Android version and app version to fetch the game's settings, so we can tune the game without an update. Some settings may differ between groups of players while we test changes.</p>
+        <p>Where the law requires consent, analytics run only with yours. Analytics event data is kept for up to 14 months, and crash and error reports for 90 days.</p>
         <p>Learn more in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
         <h3 id="purchases">Purchases: Google Play Billing</h3>
@@ -176,7 +191,7 @@
         <ul>
           <li><strong>Game data on your device:</strong> until you uninstall the game or clear its data. Copies in your phone's backup to your Google account are kept by Google under its own policies, and you can delete them in your Google account (<a href="https://support.google.com/android/answer/2819582">Google's help on Android backup</a>).</li>
           <li><strong>Analytics event data:</strong> up to 14 months.</li>
-          <li><strong>Crash reports:</strong> 90 days.</li>
+          <li><strong>Crash and error reports:</strong> 90 days.</li>
           <li><strong>Installation IDs used by Remote Config:</strong> Firebase keeps them as described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
           <li><strong>Ads data:</strong> Google keeps it as described in <a href="https://policies.google.com/technologies/retention">How Google retains data it collects</a>.</li>
           <li><strong>Purchase records:</strong> as long as we need them to verify and deliver your purchases, handle refunds and meet our legal obligations.</li>
@@ -219,7 +234,7 @@
 
       <section id="changes">
         <h2>Changes to this policy</h2>
-        <p>When we change this policy, we'll update the effective date at the top of this page. If a change is material, we'll also tell you in the game.</p>
+        <p>When we change this policy, we'll update the dates at the top of this page. If a change is material, we'll also tell you in the game.</p>
       </section>
 
       <section id="contact">

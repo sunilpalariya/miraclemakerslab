@@ -131,7 +131,7 @@ If you add ad networks through AdMob mediation, add their lines to `app-ads.txt`
 - **The game relies on Android Auto Backup being on.** If Sort Rogue ever turns backup off, adds cloud saves or adds sign-in, update this policy.
 - **Keep it in line with the Play Console's Data safety form.** When you change one, check the other, and check them against what AdMob and Firebase are set up to do.
 - **List every ad network** added through AdMob mediation before it goes live; the policy says so.
-- **Change the effective date** at the top every time you change the policy, and tell players about material changes in the game; the policy promises that too.
+- **Update the dates at the top** every time you change the policy: "Last updated" to the day you change it, and the effective date to the day the new version takes effect (usually the same day). Tell players about material changes in the game; the policy promises that too.
 - **Before launching another game**, update the policy to say whether it covers that game.
 
 ## Licence

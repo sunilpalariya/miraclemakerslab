@@ -510,6 +510,9 @@ a:hover {
 }
 
 .effective {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
   margin: 0 0 1.5rem;
   color: var(--ink-muted);
 }
