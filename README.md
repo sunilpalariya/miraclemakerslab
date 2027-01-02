@@ -31,7 +31,7 @@ Edit the files directly; there's nothing to build. A few rules keep the site wor
   - the Open Graph tags `og:url` and `og:image` must be absolute URLs (see step 7 of [the move](#moving-to-miraclemakerslabcom));
   - `404.html` works out the site's root with a small inline script, because GitHub Pages serves it at any depth (`/miraclemakerslab/a/b/c` too). It knows the `/miraclemakerslab/` path, and needs no change after the move.
 - **Keep text contrast at 4.5:1 or more.** Every text colour in `site.css` passes against the brightest part of the background (the lowest is white on the violet button, 5.7:1). Check again with any WCAG contrast checker if you change a colour.
-- **Images:** resize screenshots to 540 px wide and save them as WebP, for example `cwebp -q 80 -resize 540 0 in.png -o out.webp`. Give every image `width`, `height` and meaningful `alt` text. Keep the home page under about 1 MB in total; it's about 0.2 MB now.
+- **Images:** resize screenshots to 540 px wide and save them as WebP, for example `cwebp -q 80 -resize 540 0 in.png -o out.webp`. Give every image `width`, `height` and meaningful `alt` text. Keep the home page under about 1 MB in total; it's about 0.6 MB now.
 - **The store badge:** when Sort Rogue launches, replace the "Coming soon to Google Play" note in `index.html` (an HTML comment marks the spot) with the official [Google Play badge](https://play.google.com/intl/en_us/badges/), linking to the store listing, and follow Google's badge guidelines.
 - **The font:** `fredoka.woff2` is Fredoka's variable font cut down to width 100, weights 400–700 and Latin characters. To rebuild it from `Fredoka-Variable.ttf` with [fontTools](https://github.com/fonttools/fonttools) (`pip install fonttools brotli`):
 
