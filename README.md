@@ -6,18 +6,22 @@ The website of **Miracle Makers Lab**, an independent game studio in India, and 
 - **Privacy policy:** <https://sunilpalariya.github.io/miraclemakerslab/privacy.html> (this is the URL for Google Play, AdMob and Firebase)
 - **Later:** <https://miraclemakerslab.com/> (see [Moving to miraclemakerslab.com](#moving-to-miraclemakerslabcom))
 
-It's a plain static site: HTML and one CSS file, with no build step and no external CDNs, fonts or scripts. GitHub Pages serves it from the root of the `main` branch.
+It's a plain static site: HTML, one CSS file and one small script of its own, with no build step and no external CDNs, fonts or scripts. GitHub Pages serves it from the root of the `main` branch.
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `index.html` | Home: the studio, its games, contact and support. It holds the Google Search Console tag: [keep it](#google-search-console). |
+| `index.html` | Home: Sort Rogue with a playable board, the studio, contact and support. It holds the Google Search Console tag: [keep it](#google-search-console). |
 | `privacy.html` | The privacy policy for the studio's apps and this website. |
 | `404.html` | "Page not found", which GitHub Pages serves for every missing URL. |
-| `assets/css/site.css` | All the styles, in the colours of Sort Rogue's theme. |
+| `assets/css/site.css` | All the styles: Sort Rogue's bars, lettering and buttons, and its painted worlds. |
+| `assets/js/tiny-run.js` | The tiny Rogue Run on the home page. It stores nothing and sends nothing. |
 | `assets/fonts/fredoka/` | Fredoka, the game's font (a subset, in WOFF2), and its licence, `OFL.txt`. |
-| `assets/img/sort-rogue/` | The app icon and five screenshots (540 px wide, WebP). |
+| `assets/img/home/` | The garden on the first and the last screen, for wide and for tall windows: the game's home scene, extended with mirrored pieces of its own edges. |
+| `assets/img/worlds/` | Seven of the game's painted scenes, for the sections, the six doors and the board. |
+| `assets/img/sort-rogue/` | The app icon, the emblem, five screenshots, and three pictures of the Rogue Run cut from the store screenshots (540 px wide, WebP). |
+| `assets/img/orbs.svg` | The row of orbs under the privacy policy's title. |
 | `assets/img/og-image.jpg` | The image for link previews (1200 × 630). |
 | `favicon.ico`, `apple-touch-icon.png` | Icons made from the Sort Rogue app icon. |
 | `robots.txt` | Lets every crawler in. It only takes effect at a domain's root, so after the move. |
@@ -30,9 +34,13 @@ Edit the files directly; there's nothing to build. A few rules keep the site wor
 - **Keep every internal link and asset path relative**, like `privacy.html`, `./#games` or `assets/css/site.css`, never starting with `/`. The site must work both under `/miraclemakerslab/` and at the root of a domain. The only exceptions:
   - the Open Graph tags `og:url` and `og:image` must be absolute URLs (see step 7 of [the move](#moving-to-miraclemakerslabcom));
   - `404.html` works out the site's root with a small inline script, because GitHub Pages serves it at any depth (`/miraclemakerslab/a/b/c` too). It knows the `/miraclemakerslab/` path, and needs no change after the move.
-- **Keep text contrast at 4.5:1 or more.** Every text colour in `site.css` passes against the brightest part of the background (the lowest is white on the violet button, 5.7:1). Check again with any WCAG contrast checker if you change a colour.
-- **Images:** resize screenshots to 540 px wide and save them as WebP, for example `cwebp -q 80 -resize 540 0 in.png -o out.webp`. Give every image `width`, `height` and meaningful `alt` text. Keep the home page under about 1 MB in total; it's about 0.6 MB now.
-- **The store badge:** when Sort Rogue launches, replace the "Coming soon to Google Play" note in `index.html` (an HTML comment marks the spot) with the official [Google Play badge](https://play.google.com/intl/en_us/badges/), linking to the store listing, and follow Google's badge guidelines.
+- **Keep text contrast at 4.5:1 or more.** Every text colour in `site.css` passes against the part of the background it sits on (the lowest is white on the pink ribbon, 4.9:1). Headings in the game's lettering carry their own violet outline. Check again with any WCAG contrast checker if you change a colour.
+- **Images:** resize screenshots to 540 px wide and save them as WebP, for example `cwebp -q 80 -resize 540 0 in.png -o out.webp`. Give every image `width`, `height` and meaningful `alt` text. Keep the home page under 1.5 MB in total; it's about 1.1 MB now, of which a phone loads about 0.35 MB before scrolling.
+- **Headings in the game's lettering** (class `lettering`) hold their text twice: as text, and in `data-t`, which draws the outline. Change both.
+- **Keep the ids `about`, `games` and `contact`** on the home page: the menus of `privacy.html` and `404.html` link to them.
+- **Say only what is true of the game.** Its facts are in the store listing (`docs/store/LISTING.md` in the game's repository); the perks and the boss in `tiny-run.js` use the game's own names and rules. If you change a board there, make sure it can be won within its budget.
+- **Movement and scripts are extras.** Everything that moves stops for visitors who ask for reduced motion, and the page reads fully without JavaScript.
+- **The store badge:** when Sort Rogue launches, replace the two "Coming soon to Google Play" notes in `index.html` (HTML comments mark the spots) with the official [Google Play badge](https://play.google.com/intl/en_us/badges/), linking to the store listing, and follow Google's badge guidelines.
 - **The font:** `fredoka.woff2` is Fredoka's variable font cut down to width 100, weights 400–700 and Latin characters. To rebuild it from `Fredoka-Variable.ttf` with [fontTools](https://github.com/fonttools/fonttools) (`pip install fonttools brotli`):
 
   ```sh
