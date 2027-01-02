@@ -8,11 +8,13 @@
   <meta name="google-site-verification" content="9PVsa8qvkSg4v5KrwiFtRTbz2Wf-jr-vnMZq9-3NzMc" />
   <title>Miracle Makers Lab: playful, fair games for your phone</title>
   <meta name="description" content="Miracle Makers Lab is an independent game studio in India making playful, fair games for phones. Our first game, Sort Rogue, is coming soon to Google Play.">
-  <meta name="theme-color" content="#150f33">
+  <meta name="theme-color" content="#5528a9">
+  <script>document.documentElement.className = 'js';</script>
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/fredoka/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/tiny-run.js" defer></script>
   <!-- Link previews. These two URLs must be absolute: update them when the site moves (see README.md). -->
   <meta property="og:url" content="https://sunilpalariya.github.io/miraclemakerslab/">
   <meta property="og:image" content="https://sunilpalariya.github.io/miraclemakerslab/assets/img/og-image.jpg">
@@ -26,8 +28,26 @@
   <meta property="og:image:alt" content="The Sort Rogue app icon beside the words: Miracle Makers Lab. Playful, fair games for your phone. Sort Rogue, coming soon to Google Play.">
   <meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to main content</a>
+
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1.5Q13.2 10.8 22.5 12 13.2 13.2 12 22.5 10.8 13.2 1.5 12 10.8 10.8 12 1.5Z"/></symbol>
+    <symbol id="i-path" viewBox="0 0 24 24"><circle cx="6" cy="5.5" r="2.5"/><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8v8M8.3 6.6l7.4 4M8.3 17.4l7.4-4"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="9" y="3.5" width="11" height="15" rx="2"/><path d="M5.8 7 4.2 17.600a2 2 0 0 0 1.7 2.300l7 1M14.5 8v6M11.5 11h6"/></symbol>
+    <symbol id="i-fork" viewBox="0 0 24 24"><path d="M5.5 3v5.500a2.5 2.5 0 0 0 5 0V3M8 3v18M17.5 21V3c-2.4 1.6-3.2 4.6-3.2 8.500h3.2"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2.800c.6 3.7 5.5 5.7 5.5 10.700a5.5 5.5 0 0 1-11 0c0-2.1 1-3.6 2.2-4.5.1 1.7.8 2.6 1.7 2.8-.5-3.2.1-6.4 1.6-9Z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10.3 3v6.200L5 18.300A1.8 1.8 0 0 0 6.6 21h10.800a1.8 1.8 0 0 0 1.6-2.700L13.7 9.200V3M7.8 14.500h8.4"/></symbol>
+    <symbol id="i-echo" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 3.500v17M16 7v10M20 10v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8 19.5 5.500v5.700c0 4.7-3.1 8-7.5 10-4.4-2-7.5-5.3-7.5-10V5.500Z"/></symbol>
+    <symbol id="i-restart" viewBox="0 0 24 24"><path d="M5 12.500A7.2 7.2 0 1 0 7.4 7L5 9.200M5 4.500v4.800h4.8"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.5 10.900c.7.5 1 1.2 1 2.100h5c0-.9.3-1.6 1-2.100A6 6 0 0 0 12 3Z"/></symbol>
+    <symbol id="i-shapes" viewBox="0 0 24 24"><path d="M7 3.5 11 10.500H3ZM14 4h6.500v6.500H14ZM17.2 13.7 21 17.500l-3.8 3.8-3.8-3.800Z"/><circle cx="7" cy="17.5" r="3.4"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24"><path d="M8.2 6.300A6 6 0 0 1 17.7 10a4 4 0 0 1 2.4 6.400M16.5 18H7a4.5 4.5 0 0 1-.9-8.900M4 4l16 16"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 12.500V5a1.6 1.6 0 0 1 3.2 0v5.500m0-1a1.6 1.6 0 0 1 3.1 0v1.500m0-.5a1.6 1.6 0 0 1 3.2 0V15a6 6 0 0 1-6 6c-2.6 0-3.9-1-5.1-3l-2.2-3.800a1.6 1.6 0 0 1 2.7-1.700L9 14.3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="m9.5 11.5 2 2 3.3-3.700M11 18.500h2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4.5 8 7.5 5.500L19.5 8"/></symbol>
+  </svg>
 
   <header class="site-header">
     <div class="wrap">
@@ -47,98 +67,220 @@
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap">
-        <div class="orbs" aria-hidden="true">
-          <span class="orb orb--red"></span>
-          <span class="orb orb--yellow"></span>
-          <span class="orb orb--cyan"></span>
-          <span class="orb orb--green"></span>
-          <span class="orb orb--purple"></span>
+    <section class="hero" aria-labelledby="title">
+      <picture class="hero-art">
+        <source media="(min-aspect-ratio: 1/1)" srcset="assets/img/home/garden-wide.webp" width="1760" height="1080">
+        <img src="assets/img/home/garden-tall.webp" width="800" height="1280" fetchpriority="high" alt="">
+      </picture>
+      <div class="drift" aria-hidden="true">
+        <i class="orb orb--c"></i><i class="orb orb--k"></i><i class="orb orb--y"></i><i class="orb orb--g"></i><i class="orb orb--r"></i><i class="orb orb--p"></i><i class="orb orb--o"></i><i class="orb orb--b"></i>
+      </div>
+      <div class="wrap hero-grid">
+        <div class="emblem">
+          <img src="assets/img/sort-rogue/emblem.webp" width="491" height="860" alt="Sort Rogue's emblem: a glass flask of glowing orbs wearing a wizard's hat.">
         </div>
-        <h1>Miracle Makers <span class="lab">Lab</span></h1>
-        <p class="tagline">Playful, fair games for your phone.</p>
-        <p class="button-row">
-          <a class="button" href="#games">Meet Sort Rogue</a>
-          <a class="button button--glass" href="#contact">Contact us</a>
-        </p>
+        <div class="hero-text">
+          <h1 id="title">
+            <span class="presents lettering"><span data-t="Miracle Makers Lab presents">Miracle Makers Lab presents</span></span>
+            <span class="logo lettering"><span data-t="Sort">Sort</span> <span class="gold" data-t="Rogue">Rogue</span></span>
+          </h1>
+          <p class="tagline lettering"><span data-t="Sort the orbs. Break the rules.">Sort the orbs. Break the rules.</span></p>
+          <!-- Store badge: at launch, put the official "Get it on Google Play" badge here, linking to the store listing, instead of the "Coming soon" note. -->
+          <p class="status"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Coming soon to Google Play</p>
+          <p class="button-row">
+            <a class="button" href="#play"><span class="if-js">Play a tiny run</span><span class="if-no-js">See how it plays</span></a>
+            <a class="button button--violet" href="#about">Meet the studio</a>
+          </p>
+        </div>
       </div>
+      <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 46C180 8 360 4 560 34S960 88 1160 60 1380 20 1440 26V91H0Z"/><path class="wave-line" d="M0 46C180 8 360 4 560 34S960 88 1160 60 1380 20 1440 26"/></svg>
     </section>
 
-    <section id="about" class="section">
-      <div class="wrap">
-        <h2>About the studio</h2>
-        <p class="lead">Miracle Makers Lab is an independent game studio in India. We make playful, fair games for phones.</p>
-        <p>Sort Rogue, a ball-sort puzzle roguelite, is our first game. Every game we make, of any kind, will come from the same lab.</p>
-      </div>
-    </section>
-
-    <section id="games" class="section">
-      <div class="wrap">
-        <h2>Games</h2>
-        <article class="card">
-          <div class="game-head">
-            <img class="game-icon" src="assets/img/sort-rogue/icon.webp" width="256" height="256" alt="Sort Rogue app icon">
-            <div>
-              <h3>Sort Rogue</h3>
-              <p class="game-tagline">Sort the orbs. Break the rules.</p>
-            </div>
-          </div>
-          <p>Sort glowing orbs into flasks until each flask holds a single colour. Play more than 1,000 levels across themed chapters, each bringing new mechanics. Then take on the Rogue Run, a roguelite climb through boards, perks and bosses, and the Daily Run: one attempt a day at the same run as everyone else.</p>
-          <!-- Store badge: at launch, put the official "Get it on Google Play" badge here, linking to the store listing, and remove the "Coming soon" note. -->
-          <div class="store-slot">
-            <p class="status">Coming soon to Google Play</p>
-            <p class="platform-note">Android first, iOS later.</p>
-          </div>
-          <section class="shots" aria-label="Sort Rogue screenshots" tabindex="0">
-            <ul>
-              <li>
-                <figure>
-                  <img src="assets/img/sort-rogue/home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Sort Rogue's home screen: the game's emblem, a flask of coloured orbs wearing a wizard's hat, then buttons for Continue (level 41), Levels, Rogue Run, Daily Run and More modes.">
-                  <figcaption>Home</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure>
-                  <img src="assets/img/sort-rogue/level-map.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The level map: a winding path of numbered levels with the stars earned on each, and locked levels further along.">
-                  <figcaption>Level map</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure>
-                  <img src="assets/img/sort-rogue/smoky-flasks.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Level 216, in a blue chapter with a forge: flasks of coloured orbs, and a smoky flask whose smoke hides its orbs, with a move counter showing 4.">
-                  <figcaption>Smoky flasks</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure>
-                  <img src="assets/img/sort-rogue/rogue-run-map.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The Rogue Run map for Act 1: a path through puzzle, event, shop and rest stops, leading to the boss, The Shuffler.">
-                  <figcaption>Rogue Run</figcaption>
-                </figure>
-              </li>
-              <li>
-                <figure>
-                  <img src="assets/img/sort-rogue/daily-run.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Daily Run number 13, before it starts: today's mechanics, heavy orbs and fuse orbs; one attempt, the same run for everyone; and a Start today's run button.">
-                  <figcaption>Daily Run</figcaption>
-                </figure>
-              </li>
+    <div id="games">
+      <section id="play" class="world world--lab" aria-labelledby="play-title">
+        <div class="wrap play-grid">
+          <div class="play-text">
+            <h2 id="play-title" class="lettering"><span data-t="Pour one.">Pour one.</span> <span class="gold" data-t="Right here.">Right here.</span></h2>
+            <p class="lead">Tap a flask, tap another, and pour glowing orbs until every flask holds one color.</p>
+            <p class="if-js">This is a tiny Rogue Run, made for this page: one board, one perk and one hungry boss.</p>
+            <p>The game itself is a sorting game for adults: a calm color sort when you want to relax, and a brain teaser when you want a challenge.</p>
+            <ul class="stats">
+              <li><strong>1,000+</strong> levels</li>
+              <li><strong>16</strong> special mechanics</li>
+              <li><strong>24</strong> achievements</li>
+              <li><strong>6</strong> languages</li>
             </ul>
-          </section>
-        </article>
-      </div>
-    </section>
+          </div>
+          <div class="run rise" id="run">
+            <div class="run-bar">
+              <p class="run-name"><strong data-run="name">Sort the orbs</strong> <span data-run="moves">One color in every flask</span></p>
+              <p class="run-shields" data-run="shields" role="img" aria-label="Shields: 3 of 3" hidden></p>
+            </div>
+            <div class="run-stage" data-run="stage">
+              <div class="flasks" data-run="flasks" role="img" aria-label="Five glass flasks: three hold mixed cyan, pink and yellow orbs, and two are empty.">
+                <span class="flask"><i class="orb orb--c" style="--i:0"></i><i class="orb orb--k" style="--i:1"></i><i class="orb orb--k" style="--i:2"></i><i class="orb orb--y" style="--i:3"></i></span>
+                <span class="flask"><i class="orb orb--y" style="--i:0"></i><i class="orb orb--c" style="--i:1"></i><i class="orb orb--k" style="--i:2"></i><i class="orb orb--k" style="--i:3"></i></span>
+                <span class="flask"><i class="orb orb--y" style="--i:0"></i><i class="orb orb--y" style="--i:1"></i><i class="orb orb--c" style="--i:2"></i><i class="orb orb--c" style="--i:3"></i></span>
+                <span class="flask"></span>
+                <span class="flask"></span>
+              </div>
+            </div>
+            <div class="run-tools" data-run="tools" hidden>
+              <button type="button" class="tool tool--violet" data-run="restart"><span><svg class="icon" aria-hidden="true"><use href="#i-restart"/></svg></span>Restart</button>
+              <button type="button" class="tool tool--gold" data-run="hint"><span><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg></span>Hint</button>
+              <button type="button" class="tool tool--green" data-run="symbols" aria-pressed="false"><span><svg class="icon" aria-hidden="true"><use href="#i-shapes"/></svg></span>Symbols</button>
+            </div>
+            <p class="visually-hidden" role="status" data-run="status"></p>
+          </div>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24C160 62 340 84 560 58S900 4 1100 18 1340 66 1440 44V91H0Z"/><path class="wave-line" d="M0 24C160 62 340 84 560 58S900 4 1100 18 1340 66 1440 44"/></svg>
+      </section>
 
-    <section id="contact" class="section">
-      <div class="wrap">
-        <div class="card">
-          <h2>Contact &amp; support</h2>
+      <section class="world world--forest" aria-labelledby="rogue-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="rogue-title" class="lettering"><span data-t="Then the rules">Then the rules</span> <span class="gold" data-t="start to bend.">start to bend.</span></h2>
+            <p class="lead">The Rogue Run is a roguelike made of sorting puzzles: three acts on a branching map. You choose the way.</p>
+          </div>
+          <ol class="steps">
+            <li class="step rise">
+              <span class="node node--blue" aria-hidden="true"><svg class="icon"><use href="#i-path"/></svg></span>
+              <img class="shot shot--path" src="assets/img/sort-rogue/path.webp" width="540" height="789" loading="lazy" decoding="async" alt="The Rogue Run's map for act 1, in a forest: a branching path of puzzle, event, elite and rest stops that ends at the boss, the Glutton.">
+              <h3>Choose your path</h3>
+              <p>Puzzles, elite boards, events and rests: every stop is your call.</p>
+            </li>
+            <li class="step rise">
+              <span class="node node--gold" aria-hidden="true"><svg class="icon"><use href="#i-cards"/></svg></span>
+              <img class="shot shot--perks" src="assets/img/sort-rogue/perks.webp" width="540" height="789" loading="lazy" decoding="async" alt="The perk draft: three cards, Phoenix, Extra Flask and Echo, each with its rarity and its effect, and the odds above them.">
+              <h3>Draft your perks</h3>
+              <p>Win a board and take a card that changes how you play. The odds are always shown.</p>
+            </li>
+            <li class="step rise">
+              <span class="node node--pink" aria-hidden="true"><svg class="icon"><use href="#i-fork"/></svg></span>
+              <img class="shot shot--boss" src="assets/img/sort-rogue/boss.webp" width="540" height="789" loading="lazy" decoding="async" alt="The act 1 boss before the fight, in a red theater: the Glutton, which ate a flask, so the board has one empty flask fewer.">
+              <h3>Beat the boss</h3>
+              <p>Each act ends with one: the Glutton, the Shuffler or the Fog.</p>
+            </li>
+          </ol>
+          <ul class="chips">
+            <li>Every board has a move budget</li>
+            <li>Three shields protect your run</li>
+            <li>Combos fill the Fever meter</li>
+          </ul>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 46C180 8 360 4 560 34S960 88 1160 60 1380 20 1440 26V91H0Z"/><path class="wave-line" d="M0 46C180 8 360 4 560 34S960 88 1160 60 1380 20 1440 26"/></svg>
+      </section>
+
+      <section class="world world--night" aria-labelledby="modes-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="modes-title" class="lettering"><span data-t="Six ways in.">Six ways in.</span> <span class="gold" data-t="Pick your door.">Pick your door.</span></h2>
+          </div>
+          <ul class="modes">
+            <li class="mode rise">
+              <div class="arch"><img src="assets/img/worlds/observatory.webp" width="420" height="630" loading="lazy" decoding="async" alt="A painted observatory: a telescope, a crystal ball and a globe under a starry dome."></div>
+              <h3>Campaign</h3>
+              <p>Over 1,000 levels across themed chapters, with new mechanics along the way.</p>
+            </li>
+            <li class="mode rise">
+              <div class="arch"><img src="assets/img/worlds/forest.webp" width="640" height="960" loading="lazy" decoding="async" alt="A painted forest path under hanging lanterns, with a tree house above it."></div>
+              <h3>Rogue Run</h3>
+              <p>Three acts, perk cards, and a boss at the end of each.</p>
+            </li>
+            <li class="mode rise">
+              <div class="arch"><img src="assets/img/worlds/terrace.webp" width="420" height="630" loading="lazy" decoding="async" alt="A painted terrace laid for breakfast under a striped awning and a lemon tree."></div>
+              <h3>Daily Run</h3>
+              <p>One run a day, the same for every player. Keep your streak alive.</p>
+            </li>
+            <li class="mode rise">
+              <div class="arch"><img src="assets/img/worlds/theater.webp" width="640" height="960" loading="lazy" decoding="async" alt="A painted red theater: a golden cauldron and a trophy on a round stage."></div>
+              <h3>Boss Rush</h3>
+              <p>This week's three bosses, back to back.</p>
+            </li>
+            <li class="mode rise">
+              <div class="arch"><img src="assets/img/worlds/hourglass.webp" width="420" height="630" loading="lazy" decoding="async" alt="A painted workshop at sunset, with a large hourglass of blue sand on the bench."></div>
+              <h3>Time Attack</h3>
+              <p>60 seconds to solve as many boards as you can.</p>
+            </li>
+            <li class="mode rise">
+              <div class="arch"><img src="assets/img/worlds/lake.webp" width="420" height="630" loading="lazy" decoding="async" alt="A painted lake at sunset with a small bridge and pink water lilies."></div>
+              <h3>Zen</h3>
+              <p>Endless and calm: no timer, no move count, no score.</p>
+            </li>
+          </ul>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 24C160 62 340 84 560 58S900 4 1100 18 1340 66 1440 44V91H0Z"/><path class="wave-line" d="M0 24C160 62 340 84 560 58S900 4 1100 18 1340 66 1440 44"/></svg>
+      </section>
+
+      <section class="world world--theater" aria-labelledby="inside-title">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="inside-title" class="lettering"><span data-t="A painted world">A painted world</span> <span class="gold" data-t="behind every flask.">behind every flask.</span></h2>
+            <p class="lead">The scenery changes as you travel through the chapters. These are real screens from the game.</p>
+          </div>
+        </div>
+        <div class="phones rise" role="region" aria-label="Sort Rogue screenshots" tabindex="0">
+          <ul>
+            <li><figure class="phone">
+              <img src="assets/img/sort-rogue/level-map.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The level map in a frozen workshop: a winding golden path of numbered levels with the stars earned on each, and locked levels further along.">
+              <figcaption>The level map</figcaption>
+            </figure></li>
+            <li><figure class="phone">
+              <img src="assets/img/sort-rogue/smoky-flasks.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Level 216, in a blue chapter with a forge: flasks of colored orbs, and a smoky flask whose smoke hides its orbs, with a move counter showing 4.">
+              <figcaption>Smoky flasks</figcaption>
+            </figure></li>
+            <li><figure class="phone">
+              <img src="assets/img/sort-rogue/home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Sort Rogue's home screen: the game's emblem above a mushroom cottage, then buttons for Continue (level 41), Levels, Rogue Run, Daily Run and More modes.">
+              <figcaption>Home</figcaption>
+            </figure></li>
+            <li><figure class="phone">
+              <img src="assets/img/sort-rogue/rogue-run-map.webp" width="540" height="1200" loading="lazy" decoding="async" alt="The Rogue Run map for act 1: a branching path of puzzle, event, elite and rest stops, leading to the boss, the Shuffler.">
+              <figcaption>The Rogue Run</figcaption>
+            </figure></li>
+            <li><figure class="phone">
+              <img src="assets/img/sort-rogue/daily-run.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Daily Run number 13, before it starts: today's mechanics, heavy orbs and fuse orbs; one attempt, the same run for everyone; and a Start today's run button.">
+              <figcaption>The Daily Run</figcaption>
+            </figure></li>
+          </ul>
+        </div>
+        <div class="wrap">
+          <div class="bench rise">
+            <h3 class="lettering"><span data-t="Short breaks. Long trips.">Short breaks. Long trips.</span></h3>
+            <ul class="facts">
+              <li><span class="node node--blue" aria-hidden="true"><svg class="icon"><use href="#i-offline"/></svg></span><p><strong>Plays offline</strong> Every mode works without internet. Only ads need it.</p></li>
+              <li><span class="node node--violet" aria-hidden="true"><svg class="icon"><use href="#i-hand"/></svg></span><p><strong>One hand</strong> Tap a flask, tap another, and pause any board with one tap.</p></li>
+              <li><span class="node node--gold" aria-hidden="true"><svg class="icon"><use href="#i-shapes"/></svg></span><p><strong>Color-blind symbols</strong> A shape on every orb, and a switch to reduce motion.</p></li>
+              <li><span class="node node--green" aria-hidden="true"><svg class="icon"><use href="#i-phone"/></svg></span><p><strong>No account</strong> Your progress is saved on your phone.</p></li>
+            </ul>
+            <!-- At launch, the store badge goes here too. -->
+            <p class="soon"><span class="status"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>Coming soon to Google Play</span> <span>Android first, iOS later.</span></p>
+          </div>
+        </div>
+        <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 46C180 8 360 4 560 34S960 88 1160 60 1380 20 1440 26V91H0Z"/><path class="wave-line" d="M0 46C180 8 360 4 560 34S960 88 1160 60 1380 20 1440 26"/></svg>
+      </section>
+    </div>
+
+    <div class="evening">
+      <picture class="evening-art">
+        <source media="(min-aspect-ratio: 1/1)" srcset="assets/img/home/garden-wide.webp" width="1760" height="1080">
+        <img src="assets/img/home/garden-tall.webp" width="800" height="1280" loading="lazy" decoding="async" alt="">
+      </picture>
+      <div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="wrap evening-grid">
+        <section id="about" class="rise" aria-labelledby="about-title">
+          <h2 id="about-title" class="lettering"><span data-t="The lab">The lab</span> <span class="gold" data-t="behind the magic.">behind the magic.</span></h2>
+          <p class="lead">Miracle Makers Lab is an independent game studio in India. We make playful, fair games for phones.</p>
+          <p>Sort Rogue is our first game. Every game we make, of any kind, will come from the same lab.</p>
+        </section>
+        <section id="contact" class="card rise" aria-labelledby="contact-title">
+          <h2 id="contact-title" class="ribbon">Contact &amp; support</h2>
           <p>Questions, feedback, a bug to report or a privacy request? Email us:</p>
-          <p><a class="email" href="mailto:targetmle2023@gmail.com">targetmle2023@gmail.com</a></p>
+          <p><a class="button button--mail" href="mailto:targetmle2023@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>targetmle2023@gmail.com</a></p>
           <p>If you're reporting a bug, it helps to tell us your phone model, your Android version and what happened.</p>
           <p>To learn how our games and this website handle your data, read our <a href="privacy.html">privacy policy</a>.</p>
-        </div>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">
