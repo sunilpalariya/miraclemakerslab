@@ -26,6 +26,10 @@
   if (!root || !root.animate) return;
   const part = (name) => root.querySelector(`[data-run="${name}"]`);
 
+  /* Now that the board can be played, the first button goes straight to it. */
+  const start = document.querySelector('.hero a[href="#play"]');
+  if (start) start.href = '#run';
+
   const SIZE = 4;
   const SHIELDS = 3;
   const COLORS = { r: 'red', y: 'yellow', c: 'cyan', p: 'purple', k: 'pink' };
